@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/gitrus-core",
+    "crates/gitrus-remote",
+    "crates/gitrus-cli",
+]
+
+[workspace.dependencies]
+gitrus-core = { path = "crates/gitrus-core" }
+reqwest = { version = "0.12", features = ["json"] }
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+anyhow = "1"
+base64 = "0.22"
+dirs = "6"
+hex = "0.4"
+serde_json = "1"
+tempfile = "3"

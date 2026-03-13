@@ -1,0 +1,16 @@
+[package]
+name = "gitrus-remote"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "git-remote-walrus"
+path = "src/main.rs"
+
+[dependencies]
+gitrus-core = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+hex = { workspace = true }
